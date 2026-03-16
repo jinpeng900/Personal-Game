@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="character.cpp">
+      <Filter>源文件\人物实现</Filter>
+    </ClCompile>
+    <ClCompile Include="player.cpp">
+      <Filter>源文件\人物实现</Filter>
+    </ClCompile>
+    <ClCompile Include="enemy.cpp">
+      <Filter>源文件\人物实现</Filter>
+    </ClCompile>
+    <ClCompile Include="enemy_state_node.cpp">
+      <Filter>源文件\节点实现</Filter>
+    </ClCompile>
+    <ClCompile Include="player_state_nodes.cpp">
+      <Filter>源文件\节点实现</Filter>
+    </ClCompile>
+    <ClCompile Include="state_machine.cpp">
+      <Filter>源文件\节点实现</Filter>
+    </ClCompile>
+    <ClCompile Include="character_manager.cpp">
+      <Filter>源文件\管理实现</Filter>
+    </ClCompile>
+    <ClCompile Include="collision_manager.cpp">
+      <Filter>源文件\管理实现</Filter>
+    </ClCompile>
+    <ClCompile Include="difficulty_manager.cpp">
+      <Filter>源文件\管理实现</Filter>
+    </ClCompile>
+    <ClCompile Include="resources_manager.cpp">
+      <Filter>源文件\管理实现</Filter>
+    </ClCompile>
+    <ClCompile Include="barb.cpp">
+      <Filter>源文件\武器实现</Filter>
+    </ClCompile>
+    <ClCompile Include="sword.cpp">
+      <Filter>源文件\武器实现</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="character.h">
+      <Filter>头文件\人物类</Filter>
+    </ClInclude>
+    <ClInclude Include="enemy.h">
+      <Filter>头文件\人物类</Filter>
+    </ClInclude>
+    <ClInclude Include="player.h">
+      <Filter>头文件\人物类</Filter>
+    </ClInclude>
+    <ClInclude Include="atlas.h">
+      <Filter>头文件\工具类</Filter>
+    </ClInclude>
+    <ClInclude Include="animation.h">
+      <Filter>头文件\工具类</Filter>
+    </ClInclude>
+    <ClInclude Include="character_manager.h">
+      <Filter>头文件\人物类</Filter>
+    </ClInclude>
+    <ClInclude Include="difficulty_manager.h">
+      <Filter>头文件\工具类</Filter>
+    </ClInclude>
+    <ClInclude Include="ScoreManager.h">
+      <Filter>头文件\工具类</Filter>
+    </ClInclude>
+    <ClInclude Include="util.h">
+      <Filter>头文件\工具类</Filter>
+    </ClInclude>
+    <ClInclude Include="timer.h">
+      <Filter>头文件\工具类</Filter>
+    </ClInclude>
+    <ClInclude Include="enemy_state_node.h">
+      <Filter>头文件\状态机类</Filter>
+    </ClInclude>
+    <ClInclude Include="state_machine.h">
+      <Filter>头文件\状态机类</Filter>
+    </ClInclude>
+    <ClInclude Include="state_node.h">
+      <Filter>头文件\状态机类</Filter>
+    </ClInclude>
+    <ClInclude Include="player_state_nodes.h">
+      <Filter>头文件\状态机类</Filter>
+    </ClInclude>
+    <ClInclude Include="collision_box.h">
+      <Filter>头文件\工具类</Filter>
+    </ClInclude>
+    <ClInclude Include="collision_manager.h">
+      <Filter>头文件\工具类</Filter>
+    </ClInclude>
+    <ClInclude Include="pos.h">
+      <Filter>头文件\工具类</Filter>
+    </ClInclude>
+    <ClInclude Include="resources_manager.h">
+      <Filter>头文件\工具类</Filter>
+    </ClInclude>
+    <ClInclude Include="barb.h">
+      <Filter>头文件\武器类</Filter>
+    </ClInclude>
+    <ClInclude Include="sword.h">
+      <Filter>头文件\武器类</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{d32e9c51-2093-4e58-9c79-3831c5321bae}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4fa4e215-0894-4f08-8c94-a08899ca3c2e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{1176caab-b5cd-44f0-bc1a-536d959d3623}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\人物类">
+      <UniqueIdentifier>{08fe9174-dea8-4ded-9eda-e8b3e976573f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\工具类">
+      <UniqueIdentifier>{f286db01-84c3-4c28-b773-d4673bb08788}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\状态机类">
+      <UniqueIdentifier>{d9bafe21-2476-4da0-be46-b35573261f51}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\武器类">
+      <UniqueIdentifier>{7dab0dc4-2ad0-4999-b2ef-8608308a4fae}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\人物实现">
+      <UniqueIdentifier>{d976daff-469d-4cc2-be57-746d3ed98a4f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\节点实现">
+      <UniqueIdentifier>{46a86809-fbd5-4c7d-9b8b-81f37be86627}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\管理实现">
+      <UniqueIdentifier>{14c3ac51-2446-41c8-8fdc-813c3c438dda}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\武器实现">
+      <UniqueIdentifier>{3ad7996f-65d5-4df1-a088-ee691c88e48d}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
